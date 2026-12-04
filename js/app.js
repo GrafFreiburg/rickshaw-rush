@@ -37,6 +37,8 @@
     const norm = n.toLowerCase().replace(OK_WORDS, '').replace(/0/g, 'o').replace(/1/g, 'i').replace(/3/g, 'e').replace(/4/g, 'a')
       .replace(/5/g, 's').replace(/7/g, 't').replace(/[^a-zäöüß]/g, '');
     if (BAD.some((b) => norm.indexOf(b) >= 0)) return 'Please choose a different name. 🙂';
+    // Lehrername ist reserviert (Mr. Graf, MrGraf, Herr Graf, Mister_Graf …)
+    if (/(mr|mister|herr|hr|sir|lehrer|teacher)graf|^graf$/.test(norm)) return 'This name is reserved for your teacher. 🙂';
     return '';
   }
   const ADJ = ['Turbo', 'Spicy', 'Neon', 'Cosmic', 'Masala', 'Royal', 'Funky', 'Mighty', 'Sneaky', 'Golden', 'Rapid', 'Chill', 'Electric', 'Monsoon', 'Lucky', 'Crazy'];
