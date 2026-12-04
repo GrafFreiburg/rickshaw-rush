@@ -2,7 +2,7 @@
 window.RR_BOARD = (function () {
   'use strict';
   const cfg = window.RR_CONFIG || {};
-  const url = (cfg.supabaseUrl || '').trim().replace(/\/+$/, '');
+  const url = (cfg.supabaseUrl || '').trim().replace(/\/+$/, '').replace(/\/rest\/v1$/i, '');
   const key = (cfg.supabaseKey || '').trim();
   const online = !!(url && key);
   const LKEY = 'rr_local_scores';

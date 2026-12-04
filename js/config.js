@@ -9,8 +9,8 @@
    Bleiben die Felder leer, gibt es nur eine Bestenliste pro Gerät.
    ===================================================================== */
 window.RR_CONFIG = {
-  supabaseUrl: "",   // z. B. "https://abcdefgh.supabase.co"
-  supabaseKey: "",   // z. B. "sb_publishable_..." oder "eyJhbGciOi..."
+  supabaseUrl: "https://beojsohdgmiozhqutcds.supabase.co",
+  supabaseKey: "sb_publishable_V7RMdiJwI3TdtjTpmLt1Kw_GxzLewJR",
 
   // Optional: Standard-Klassencode, falls der Link keinen ?klasse=... enthält
   defaultClass: "",
